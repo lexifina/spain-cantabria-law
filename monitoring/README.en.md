@@ -6,18 +6,27 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Cantabria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-03 06:21 UTC, BOE consolidated legislation, autonomous communities (open data): 21 addresses read; 0 added, 0 changed, 0 removed; no change; 2 not published, 0 of them with no reason.
+**Last check:** 2026-12-04 15:09 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 4 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-03 06:21 UTC | no change | watched |
+| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-03 06:21 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 15:09](checks/2026-12.md#es-boe-autonomico-20261204t150920z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 14:08](checks/2026-12.md#es-boe-autonomico-20261204t140825z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 13:08](checks/2026-12.md#es-boe-autonomico-20261204t130831z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 12:08](checks/2026-12.md#es-boe-autonomico-20261204t120827z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 11:08](checks/2026-12.md#es-boe-autonomico-20261204t110832z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 10:09](checks/2026-12.md#es-boe-autonomico-20261204t100915z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 09:08](checks/2026-12.md#es-boe-autonomico-20261204t090829z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 08:08](checks/2026-12.md#es-boe-autonomico-20261204t080802z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-04 06:21](checks/2026-12.md#es-boe-autonomico-20261204t062128z) | boe-autonomico | 18 | 0 | 2 | 0 | 4 (0) | the check failed | — |
 | [2026-12-03 06:20](checks/2026-12.md#es-boe-autonomico-20261203t062058z) | boe-autonomico | 21 | 0 | 0 | 0 | 2 (0) | no change | — |
 | [2026-12-02 06:20](checks/2026-12.md#es-boe-autonomico-20261202t062005z) | boe-autonomico | 21 | 0 | 0 | 0 | 2 (0) | no change `audit-disagrees` | — |
 | [2026-12-01 06:23](checks/2026-12.md#es-boe-autonomico-20261201t062349z) | boe-autonomico | 21 | 0 | 0 | 0 | 2 (0) | no change `audit-disagrees` | — |
