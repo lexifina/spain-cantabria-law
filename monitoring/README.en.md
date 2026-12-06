@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Cantabria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-06 15:14 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 4 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 16:08 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 4 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 16:08](checks/2026-12.md#es-boe-autonomico-20261206t160828z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
 | [2026-12-06 15:14](checks/2026-12.md#es-boe-autonomico-20261206t151416z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
 | [2026-12-06 14:08](checks/2026-12.md#es-boe-autonomico-20261206t140833z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
 | [2026-12-06 13:33](checks/2026-12.md#es-boe-autonomico-20261206t133332z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
