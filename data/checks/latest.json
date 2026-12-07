@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:17:24Z",
+ "generated": "2026-12-07T15:29:36Z",
  "latest": {
   "boe-autonomico|spain/cantabria/acts": {
    "attempt": 8,
@@ -17,14 +17,14 @@
     "repo": 152,
     "source_in_scope": 154
    },
-   "check_id": "es-boe-autonomico-20261206T160828Z",
+   "check_id": "es-boe-autonomico-20261207T150919Z",
    "commits": null,
    "corpus": "spain/cantabria/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-06T16:08:47Z",
+   "finished": "2026-12-07T15:11:07Z",
    "flags": [],
    "gap": 4,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 16:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261206T160541Z); this repository's data run to 2026-11-06; 2 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 15:06 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261207T150602Z); this repository's data run to 2026-11-06; 2 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -41,7 +41,7 @@
    },
    "snapshot": "2026-12-05T06:15:30Z",
    "source": "boe-autonomico",
-   "started": "2026-12-06T16:08:28Z",
+   "started": "2026-12-07T15:09:19Z",
    "unexplained": 0,
    "verify": null
   }
