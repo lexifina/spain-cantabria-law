@@ -6,7 +6,7 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Cantabria: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-09 19:04 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 17 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 4 sin publicar, 0 de ellas sin motivo.
+**Última comprobación:** 2026-12-09 20:04 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 17 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 4 sin publicar, 0 de ellas sin motivo.
 
 ## Fuentes
 
@@ -18,6 +18,7 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 20:04](checks/2026-12.md#es-boe-autonomico-20261209t200430z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | la comprobación falló | — |
 | [2026-12-09 19:03](checks/2026-12.md#es-boe-autonomico-20261209t190345z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | la comprobación falló | — |
 | [2026-12-09 18:04](checks/2026-12.md#es-boe-autonomico-20261209t180423z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | la comprobación falló | — |
 | [2026-12-09 16:23](checks/2026-12.md#es-boe-autonomico-20261209t162324z) | boe-autonomico | 18 | 0 | 0 | 0 | 4 (0) | la comprobación falló | — |
