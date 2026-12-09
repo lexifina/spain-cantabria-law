@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Cantabria only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 15:11 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 4 not published, 0 of them with no reason.
+**Last check:** 2026-12-09 16:23 UTC, BOE consolidated legislation, autonomous communities (open data): 18 addresses read; 0 added, 0 changed, 0 removed; the check failed; 4 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 16:23](checks/2026-12.md#es-boe-autonomico-20261209t162324z) | boe-autonomico | 18 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-08 16:05](checks/2026-12.md#es-boe-autonomico-20261208t160539z) | boe-autonomico | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-08 15:02](checks/2026-12.md#es-boe-autonomico-20261208t150217z) | boe-autonomico | 18 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-08 08:08](checks/2026-12.md#es-boe-autonomico-20261208t080842z) | boe-autonomico | 18 | 0 | 0 | 0 | 4 (0) | the check failed | — |
+| [2026-12-08 06:28](checks/2026-12.md#es-boe-autonomico-20261208t062801z) | boe-autonomico | 18 | 0 | 0 | 0 | 4 (0) | the check failed | — |
 | [2026-12-07 15:09](checks/2026-12.md#es-boe-autonomico-20261207t150919z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
 | [2026-12-07 14:09](checks/2026-12.md#es-boe-autonomico-20261207t140900z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
 | [2026-12-07 12:21](checks/2026-12.md#es-boe-autonomico-20261207t122128z) | boe-autonomico | 17 | 0 | 0 | 0 | 4 (0) | the check failed | — |
