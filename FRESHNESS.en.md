@@ -8,8 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BOE consolidated legislation, autonomous communities (open data) · `spain/cantabria/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-03 06:21 UTC**.
-- Acts held here: 152; current at the source: 150; changed at the source since the version held here: 2; no longer at the source: 0.
-- Not published: 4 (changed at the source since the version held here: 2, outside this repository's scope: 2); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-29 06:11 UTC**.
+- Acts held here: 152; current at the source: 149; changed at the source since the version held here: 3; no longer at the source: 0.
+- Compared with the source in this read: 1 of the 152 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 5 (changed at the source since the version held here: 3, outside this repository's scope: 2); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
