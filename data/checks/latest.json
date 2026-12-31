@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:13:50Z",
+ "generated": "2026-12-31T06:56:25Z",
  "latest": {
   "boe-autonomico|spain/cantabria/acts": {
    "attempt": 1,
@@ -26,11 +26,11 @@
     "repo": 152,
     "source_in_scope": 154
    },
-   "check_id": "es-boe-autonomico-20261229T061125Z",
+   "check_id": "es-boe-autonomico-20261231T065347Z",
    "commits": null,
    "corpus": "spain/cantabria/acts",
    "error": null,
-   "finished": "2026-12-29T06:11:32Z",
+   "finished": "2026-12-31T06:53:55Z",
    "flags": [
     {
      "detail": "3 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
@@ -38,14 +38,14 @@
     }
    ],
    "gap": 5,
-   "note": "the BOE's list of 12520 consolidated norms (8890 Estatal, 3630 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261229T051859Z); this repository's data run to 2026-10-30; 2 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12524 consolidated norms (8892 Estatal, 3632 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261231T051544Z); this repository's data run to 2026-10-30; 2 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 14,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -53,9 +53,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-28T14:59:06Z",
+   "snapshot": "2026-12-30T12:46:31Z",
    "source": "boe-autonomico",
-   "started": "2026-12-29T06:11:25Z",
+   "started": "2026-12-31T06:53:47Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
